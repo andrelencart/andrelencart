@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm André Lencart</h1>
+<h1 align="center">Hi, I'm André</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Roboto+Flex&duration=3000&pause=500&color=F7F7F7&center=true&vCenter=true&width=520&height=60&lines=Software+development+student+at+42+Lisboa;Program+Solution+Specialist+at+Shaken+Academy" alt="Typing SVG" />
